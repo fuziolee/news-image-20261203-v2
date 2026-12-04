@@ -1,0 +1,24 @@
+Sum up 3 December's world news in one image
+
+Build a rescue v2 entry from scratch for the make.fun event
+news-image-20261203 ("Sum up 3 December's world news in one image",
+$100, 50 paid places, deadline Saturday 5 December 2026 07:00 WIB).
+
+Rules for this build:
+- Write the renderer (main.py, Python stdlib + PIL) completely from
+  scratch. Never read or copy any file from the v1 entry.
+- One page, 1024x1024, deterministic (two renders byte-identical).
+- 50 stories, every one dated and sourced, all from 3 December 2026:
+  4 hero stories with hand-drawn scenes, 12 brief stories with drawn
+  icons, 34 one-liners. Regions: Europe 7, Middle East 5, Asia 5,
+  Americas 12, Africa 10, Oceania 4, Global 7.
+- Numbered world map with the 16 hero + brief story places, a UTC
+  timeline of the day, and a "By the numbers" tally.
+- Every one-liner must fit on exactly one line: assert each line's
+  measured width fits its column, and assert a gap-row ink scan shows
+  no overlap between adjacent one-liner rows. Do not submit an entry
+  with any render defect.
+- README.md with the three live make.fun badges naming owner fuziolee
+  and repo news-image-20261203-v2. owner.json with the payout wallet.
+- Run the kit check; only submit when it passes with 0 failed and
+  thinking_priced PASS.
